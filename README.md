@@ -8,6 +8,10 @@ Retour d'expérience — décembre 2026. Le protocole IR est **entièrement déc
 Home Assistant peut envoyer **n'importe quelle commande** (mode, consigne au demi-degré, Boost, Séchage)
 sans apprendre les touches une par une.
 
+![Télécommande Horus 550S340000](telecommande-horus.jpg)
+
+*Télécommande Horus 550S340000 : ⌂ = Fil pilote, ✱ = Hors-gel, AUTO = Auto-Boost ; en haut, Séchage (gauche), Marche/Arrêt (centre), Boost (droite).*
+
 ## Matériel
 
 - Sèche-serviettes soufflant De'Longhi / DL Radiators, télécommande IR à écran LCD **Horus 550S340000**
